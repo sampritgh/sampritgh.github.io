@@ -198,3 +198,100 @@ img {
   color: #f2f2f2;
 
 }
+.publications-table {
+    width: 90%;
+    border-collapse: collapse;
+    border: 1px solid #a0a0a0;
+}
+
+.publications-table td {
+    padding: 15px;
+    vertical-align: middle;
+    border: 1px solid #a0a0a0;
+}
+
+.publications-table .paper-info {
+    width: 80%;
+    text-align: left;
+    padding-left: 2.5em;
+    text-indent: -1.2em;
+}
+
+.publications-table .paper-links {
+    width: 20%;
+    text-align: center;
+}
+
+.paper-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+}
+
+.paper-links img {
+    height: 21px;
+    max-width: 100%;
+}
+.paper-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #a0a0a0;
+    border-radius: 4px;
+    padding: 5px 12px;
+    margin: 3px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.paper-links a:hover {
+    background-color: #e8eef5;
+    border-color: #6082B6;
+}
+.paper-links .arxiv-button {
+    background-color: white;
+    border: 1px solid #b31b1b;
+    border-radius: 5px;
+    padding: 6px 16px;
+    transition: background-color 0.2s;
+}
+
+.arxiv-button:hover {
+    background-color: #fff0f0;
+}
+
+.paper-links .arxiv-button img {
+    height: 18px;
+    width: auto;
+}
+.paper-links .zenodo-button {
+    color: #1682d4;
+    background-color: white;
+    border: 1px solid #1682d4;
+    border-radius: 4px;
+    padding: 3px 12px;
+    font-size: 90%;
+    text-decoration: none;
+}
+
+.paper-links .zenodo-button:hover {
+    background-color: #e8f4ff;
+}
+.publications-heading {
+    width: 88%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.orcid-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 70%;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.orcid-link img {
+    height: 24px;
+}
